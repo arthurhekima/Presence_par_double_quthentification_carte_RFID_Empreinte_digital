@@ -13,6 +13,9 @@ CREATE TABLE utilisateurs (
 CREATE TABLE presences (
     id INT AUTO_INCREMENT PRIMARY KEY,
     utilisateur_id INT,
-    date_heure TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    date DATE,
+    heure_entree DATETIME,
+    heure_sortie DATETIME,
     FOREIGN KEY (utilisateur_id) REFERENCES utilisateurs(id)
 );
+
